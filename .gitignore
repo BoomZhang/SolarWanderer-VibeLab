@@ -1,0 +1,9 @@
+local.properties
+.gradle/
+build/
+*/build/
+unityLibrary/src/main/Il2CppOutputProject/
+.idea/
+*.iml
+.DS_Store
+unityLibrary/symbols/
