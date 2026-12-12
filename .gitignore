@@ -3,7 +3,7 @@ local.properties
 build/
 */build/
 unityLibrary/src/main/Il2CppOutputProject/
+unityLibrary/symbols/
 .idea/
 *.iml
 .DS_Store
-unityLibrary/symbols/
